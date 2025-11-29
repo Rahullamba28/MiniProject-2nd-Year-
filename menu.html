@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaur Cafe - Menu</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url("gaurcafe.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+        }
+
+        header {
+            background: #ff5722;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .menu-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .category-title {
+            font-size: 26px;
+            font-weight: bold;
+            margin: 35px 0 15px;
+            color: #333;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .item-card {
+            background: #ffffff;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .item-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+        }
+
+        .item-img {
+            width: 100%;
+            height: 150px;
+            background: #ddd;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        .item-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .item-price {
+            font-size: 18px;
+            color: #ff5722;
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            background: #ff5722;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #e64a19;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>Gaur Cafe - Menu</header>
+
+    <div class="menu-container">
+
+        <!-- SNACKS SECTION -->
+        <div class="category-title">Snacks</div>
+        <div class="menu-grid">
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Veg Sandwich</div><div class="item-price">₹60</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Cheese Sandwich</div><div class="item-price">₹80</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Paneer Sandwich</div><div class="item-price">₹100</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">French Fries</div><div class="item-price">₹90</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Masala Fries</div><div class="item-price">₹110</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Nachos (Cheese)</div><div class="item-price">₹130</div><a class="btn">Add to Cart</a></div>
+
+        </div>
+
+        <!-- COFFEE & BEVERAGES -->
+        <div class="category-title">Coffee & Beverages</div>
+        <div class="menu-grid">
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Cold Coffee</div><div class="item-price">₹120</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Hot Coffee</div><div class="item-price">₹70</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Iced Latte</div><div class="item-price">₹140</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Chocolate Shake</div><div class="item-price">₹150</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Strawberry Shake</div><div class="item-price">₹160</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Oreo Shake</div><div class="item-price">₹170</div><a class="btn">Add to Cart</a></div>
+
+        </div>
+
+        <!-- FAST FOOD -->
+        <div class="category-title">Fast Food</div>
+        <div class="menu-grid">
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Veg Burger</div><div class="item-price">₹110</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Cheese Burger</div><div class="item-price">₹140</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Double Patty Burger</div><div class="item-price">₹170</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Paneer Pizza</div><div class="item-price">₹180</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Margherita Pizza</div><div class="item-price">₹160</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Veg Loaded Pizza</div><div class="item-price">₹200</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Garlic Bread</div><div class="item-price">₹90</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Cheese Garlic Bread</div><div class="item-price">₹120</div><a class="btn">Add to Cart</a></div>
+
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="category-title">Desserts</div>
+        <div class="menu-grid">
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Brownie</div><div class="item-price">₹90</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Brownie with Ice Cream</div><div class="item-price">₹140</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Chocolate Muffin</div><div class="item-price">₹70</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Vanilla Cup Cake</div><div class="item-price">₹50</div><a class="btn">Add to Cart</a></div>
+
+        </div>
+
+        <!-- SPECIAL ITEMS -->
+        <div class="category-title">Special Items</div>
+        <div class="menu-grid">
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Special Gaur Cafe Combo</div><div class="item-price">₹299</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Cheese Overloaded Fries</div><div class="item-price">₹180</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Mini Pizza Platter</div><div class="item-price">₹250</div><a class="btn">Add to Cart</a></div>
+
+            <div class="item-card"><div class="item-img"></div><div class="item-name">Club Sandwich</div><div class="item-price">₹150</div><a class="btn">Add to Cart</a></div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 Gaur Cafe | Part of Restro-Mart Platform
+    </footer>
+
+</body>
+</html>
